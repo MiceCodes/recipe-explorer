@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe fetcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Recipe Explorer</h1>
+    </header>
+
+    <main>
+        <section id="search-section">
+            <h2>Find a recipe</h2>
+            <input type="search" id="search-input" placeholder="e.g, Chocolate Muffins">
+            <button id="search-btn">Search</button>
+        </section>
+
+        <section id="dietary-filters">
+            <h3>Dietary Preferences:</h3>
+
+            <input type="checkbox" id="gluten-free" name="diet" value="gluten-free">
+            <label for="gluten-free">Gluten Free</label>
+
+            <input type="checkbox" id="vegan" name="diet" value="vegan">
+            <label for="vegan">Vegan</label>
+
+            <input type="checkbox" id="dairy-free" name="diet" value="dairy-free">
+            <label for="dairy-free">Dairy Free</label>
+        </section>
+
+        <section id="recipe-container"></section>
+    </main>
+    <footer>
+        <p>Built by Melokuhle Maseko | Powered by Spoonacular API</p>
+    </footer>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>
